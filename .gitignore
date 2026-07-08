@@ -1,0 +1,2 @@
+#ignore WA session data
+wp_edge_session/*
