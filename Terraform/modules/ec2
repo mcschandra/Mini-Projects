@@ -1,0 +1,5 @@
+module "ec2-instance" {
+source = terraform-aws-modules/ec2-instances/aws"
+instance_type = "t3.micro"
+}
+
